@@ -19,21 +19,27 @@ Alternatively, use [GitHub's private security advisory flow](https://github.com/
 
 ## What we treat as a vulnerability
 
-- Credential leakage paths (template files exposing real auth, MCP servers logging tokens, hooks writing secrets to disk)
-- Unsanitized command execution (shell injection through user-controlled vault content)
-- Privilege escalation (an agent or skill obtaining permissions the operator didn't grant)
-- Path traversal (writes outside the vault root)
-- Supply-chain risks in bundled MCPs or hook scripts
+The framework's [trust model](https://github.com/The-AIOS/aios/blob/main/SECURITY.md#trust-model) names one boundary: what Claude Code and your operating system enforce (permission rules, the Bash sandbox, what a session was never given, your user account). Everything else AIOS does is a heuristic: useful, and not a wall. The scope follows from that.
 
-## What we don't treat as a vulnerability
+**In scope, report privately:**
 
-- "Anyone with shell access to my machine can read my vault" — yes, intentional. The vault is local.
-- An agent generating bad output. That's a quality bug, not a security bug.
-- Third-party MCP servers having their own vulnerabilities. Report those upstream.
+- **Escaping a boundary through an AIOS mechanism**: an AIOS script, hook or command that gets a session past a permission rule or sandbox it was configured with, or gives an agent or skill a permission the operator did not grant.
+- **Credentials leaving the trust envelope through an AIOS mechanism**: template files exposing real auth, an MCP server logging tokens, a hook writing secrets where they travel.
+- **Code that does something other than what the docs promise**: an importer keeping more than it says, a guard that does not guard what it names, a pinned or vendored component that is not what we say it is.
+- **Content that becomes a command**: shell injection through vault content or a bus request, path traversal that writes outside the vault root.
+
+**Out of scope, and still welcome as regular issues:**
+
+- Prompt injection on its own: a session reading content that tells it to do something. That is the shape of every agentic system, and the boundary is what contains it.
+- Getting past a heuristic: `INTENT.md`, provenance labels, the git guards, the CI checks, a model's refusal.
+- The consequences of the containment rung you chose (FORTRESS.md).
+- Third-party skills and MCP servers you added yourself: report those upstream.
+- "Anyone with shell access to my machine can read my vault": yes, intentionally. The vault is local.
+- An agent producing bad output: a quality bug, not a security bug.
 
 ## Supported versions
 
-The framework is currently at `v0.1.0` and pre-1.0 — only the latest tagged release receives security fixes. Once the framework hits 1.0, this policy will expand to cover N–1 minor versions.
+The framework is pre-1.0: only the latest tagged release receives security fixes ([releases](https://github.com/The-AIOS/aios/releases)). Once the framework hits 1.0, this policy will expand to cover N–1 minor versions.
 
 ## Disclosure
 
