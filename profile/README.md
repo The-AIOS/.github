@@ -8,7 +8,7 @@ Everyone is building an AIOS. We built **The AIOS**: a team of agents that works
 
 > **What it is.** A nature-inspired learning system your AI works inside: your context, your rules, your rituals, built to understand how you think, work and want to succeed. It remembers and never stops learning about you and your business. Not a second brain. Yours, amplified.
 >
-> **What it does.** It turns AI from a chat you prompt into an agentic team of A-players you orchestrate: many sessions side by side, each loading the right context, working by one culture, taking initiative, and cryptographically contained within your rules.
+> **What it does.** It turns AI from a chat you prompt into an agentic team of A-players you orchestrate: many sessions side by side, each loading the right context, working by one culture, taking initiative, and contained by the rules you set and the permissions Claude Code enforces.
 
 **[the-aios.com](https://the-aios.com)** — the live site (EN · ES · PT) · **[Operating Manual](https://the-aios.com/manual)** — read it online or take the PDF: first principles through to 24/7 containment.
 
