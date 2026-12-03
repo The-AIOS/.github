@@ -6,6 +6,10 @@
 
 Everyone is building an AIOS. We built **The AIOS**: a team of agents that works for you, with everyone, within your rules.
 
+> **What it is.** A nature-inspired learning system your AI works inside: your context, your rules, your rituals, built to understand how you think, work and want to succeed. It remembers and never stops learning about you and your business. Not a second brain. Yours, amplified.
+>
+> **What it does.** It turns AI from a chat you prompt into an agentic team of A-players you orchestrate: many sessions side by side, each loading the right context, working by one culture, taking initiative, and contained by the rules you set and the permissions Claude Code enforces.
+
 **[the-aios.com](https://the-aios.com)** — the live site (EN · ES · PT) · **[Operating Manual](https://the-aios.com/manual)** — read it online or take the PDF: first principles through to 24/7 containment.
 
 ## Who this is for
@@ -66,6 +70,10 @@ Three things you install, two things you read, and one that quietly sets the rul
 - **[`.github`](https://github.com/The-AIOS/.github)** — the org-level community health files, which **inherit as defaults to every repo here**: [CONTRIBUTING](https://github.com/The-AIOS/.github/blob/main/CONTRIBUTING.md) (the `custom/` rule, commit and CHANGELOG format, GPL-2.0-or-later inbound terms, the anti-personal-content discipline), [SECURITY](https://github.com/The-AIOS/.github/blob/main/SECURITY.md), issue and PR templates. Anonymized and operator-agnostic by design — a repo overrides these only when it has something genuinely specific to add.
 
 CI on the framework runs a multi-job validation gate on every PR — repo structure · plugin manifests · YAML frontmatter · capability counts · migration drift · personalization hygiene — so a broken contribution fails before review rather than after merge.
+
+## What's being built next
+
+The roadmap is public, where you already look: **[the shipments board](https://github.com/orgs/The-AIOS/projects/1)** gathers everything in flight. Each shipment is a milestone named `Shipment NN · what it delivers`, with the same name and a one-line goal in every repository it touches: [`aios`](https://github.com/The-AIOS/aios/milestones) · [`aios-app`](https://github.com/The-AIOS/aios-app/milestones) · [`aios-glass`](https://github.com/The-AIOS/aios-glass/milestones) · [`site`](https://github.com/The-AIOS/site/milestones). A public issue is the source of truth for public work: to pick something up, look for `help wanted`, and check `status: in-progress` first.
 
 ---
 
