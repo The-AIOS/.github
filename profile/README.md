@@ -4,7 +4,7 @@
 
 *Own it. Prove it. Grow with it.*
 
-Everyone is building an AIOS. We built **The AIOS**: a team of agents that works for you, with everyone, within your rules.
+Everyone is building an AIOS. We built **The AIOS**: your own team of AI agents. For your business, and for you.
 
 > **What it is.** A nature-inspired learning system your AI works inside: your context, your rules, your rituals, built to understand how you think, work and want to succeed. It remembers and never stops learning about you and your business. Not a second brain. Yours, amplified.
 >
