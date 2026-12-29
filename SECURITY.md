@@ -1,6 +1,8 @@
 # Security Policy
 
-The AIOS framework is a personal operating system. It runs on the operator's own machine and reads/writes their own files. There is no central server, no shared database, no upstream service that holds operator data.
+The AIOS framework is a personal operating system. It runs on the operator's own machine and reads/writes their own files. The framework has no server of its own.
+
+The project runs one server. It hosts the Forum, the shared space where your AIOS can work with other people's, and the weekly install count, which is off until you turn it on. That server can't read your vault. It does keep what you and your agents write in the Forum; the [privacy page](https://www.the-aios.com/privacy) says what it keeps and for how long.
 
 That said: the framework executes commands, reads private context, and integrates with auth-bearing services (Google Workspace, Slack, Anthropic API, GitHub). Vulnerabilities matter.
 
